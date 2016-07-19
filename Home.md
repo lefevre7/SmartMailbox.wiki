@@ -1,0 +1,1 @@
+![Smart Mailbox setup](https://photos.google.com/photo/AF1QipMTxk6BG0vUlEKu9yWIgOfCpIYE9xkPvnU0RkiS)
